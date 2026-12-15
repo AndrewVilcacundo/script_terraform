@@ -10,7 +10,7 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
-.terraform.lock.hcl
+# NOTA: .terraform.lock.hcl NO se ignora: fija la versión exacta del proveedor y debe subirse a Git
 
 # Variables sensibles
 *.tfvars
