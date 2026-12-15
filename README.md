@@ -130,14 +130,3 @@ az provider register --namespace Microsoft.Network
 - **Plan** (`terraform plan`): consulta Azure con tus credenciales, pero no crea recursos.
 - **Despliegue real** (`terraform apply`): crea los recursos y genera costes hasta que ejecutes `terraform destroy`.
 
-## 8. Publicar en GitHub
-
-```powershell
-git add .
-git commit -m "Infraestructura TechUStart en Azure con Terraform"
-git branch -M main
-git remote add origin https://github.com/<tu-usuario>/<tu-repo>.git
-git push -u origin main
-```
-
-Antes del push, comprueba con `git status` que no aparezcan `terraform.tfstate`, la carpeta `.terraform/` ni ninguna clave privada.
